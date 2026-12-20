@@ -33,7 +33,7 @@
     "@playwright/test": "^1.65.1",
     "@types/d3-selection": "^3.0.14",
     "@types/d3-zoom": "^3.0.9",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@vite-pwa/assets-generator": "^2.0.0",
     "eslint": "^10.15.0",
     "prettier": "^3.10.1",
