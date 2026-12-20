@@ -30,7 +30,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.0",
-    "@playwright/test": "^1.65.1",
+    "@playwright/test": "^1.66.0",
     "@types/d3-selection": "^3.0.14",
     "@types/d3-zoom": "^3.0.9",
     "@types/node": "^26.6.11",
